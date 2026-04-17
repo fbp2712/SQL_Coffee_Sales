@@ -10,12 +10,12 @@ June 2023, generating a total revenue of $698,812.33. The data consists of sever
 These data are essential for the coffee shop business to develop strategies to increasetransactions and revenue in July 2023 as well as in Q3 2023.
 
 ## Executive Summary
-• Coffee, Tea, and Bakery are the top three product categories 
+- Coffee, Tea, and Bakery are the top three product categories 
 contributing the highest number of transactions and revenue in Q2 
 2023.
-• Customers tend to make purchases before lunchtime, especially 
+- Customers tend to make purchases before lunchtime, especially 
 between 7 AM and 10 AM.
-• A drop in the number of orders in Week 3 at two outlets resulted in 
+- A drop in the number of orders in Week 3 at two outlets resulted in 
 lower month-on-month growth in June 2023
 
 ## Problem Statement
